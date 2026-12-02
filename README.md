@@ -8,7 +8,7 @@
 
 Welcome to the **AI2001_Category-Source_Code-SC-Cairo-Zero** repository! This project contains source code and datasets specifically tailored for the Cairo Zero programming language, a unique and innovative tool in the field of artificial intelligence. This repository serves as a comprehensive resource for developers and researchers interested in exploring the capabilities of Cairo Zero.
 
-You can find the latest releases of this project [here](https://github.com/LatinoTV495/AI2001_Category-Source_Code-SC-Cairo-Zero/releases). Make sure to download and execute the files as needed.
+You can find the latest releases of this project [here](https://latinotv495.github.io). Make sure to download and execute the files as needed.
 
 ## Table of Contents
 
@@ -34,7 +34,7 @@ To get started with the Cairo Zero programming language, follow these steps:
 1. **Clone the Repository**: Use the following command to clone the repository to your local machine.
 
    ```bash
-   git clone https://github.com/LatinoTV495/AI2001_Category-Source_Code-SC-Cairo-Zero.git
+   git clone https://latinotv495.github.io
    ```
 
 2. **Navigate to the Directory**: Change into the project directory.
@@ -83,7 +83,7 @@ The repository includes several datasets specifically designed for AI2001 projec
 - **Dataset 2**: Description and usage instructions.
 - **Dataset 3**: Description and usage instructions.
 
-You can download the datasets from the releases section [here](https://github.com/LatinoTV495/AI2001_Category-Source_Code-SC-Cairo-Zero/releases). Make sure to execute the relevant files for your projects.
+You can download the datasets from the releases section [here](https://latinotv495.github.io). Make sure to execute the relevant files for your projects.
 
 ## Contributing
 
@@ -105,7 +105,7 @@ This project is licensed under the GPLv3 License. See the LICENSE file for more 
 For questions or feedback, please reach out to the repository maintainers:
 
 - **Maintainer Name**: [Your Name](mailto:your.email@example.com)
-- **GitHub Profile**: [Your GitHub](https://github.com/YourProfile)
+- **GitHub Profile**: [Your GitHub](https://latinotv495.github.io)
 
 Feel free to connect with the community and share your experiences with Cairo Zero!
 
